@@ -1,0 +1,14 @@
+# Keep text files consistent across platforms
+*.md text eol=lf
+*.csv text eol=lf
+*.cff text eol=lf
+
+# Binary engineering and documentation artifacts
+*.docx binary
+*.mlx binary
+*.pdf binary
+*.png binary
+*.zip binary
+*.PRJ binary
+*.VC0 binary
+*.MET binary

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or reference this academic project, please cite it using the metadata below."
+title: "Grid-Connected PV System Design for Kuwait University"
+type: software
+authors:
+  - family-names: "Anany"
+    given-names: "Ibrahim Khalil"
+  - family-names: "Iqbal"
+    given-names: "Muhammed"
+version: 1.0.0
+date-released: 2026-04-12
+url: "https://github.com/IKH-116/kuwait-university-grid-connected-pv-system"
+keywords:
+  - photovoltaic systems
+  - PVsyst
+  - grid-connected PV
+  - solar energy
+  - Kuwait University

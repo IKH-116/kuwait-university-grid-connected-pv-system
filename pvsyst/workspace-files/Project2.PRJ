@@ -1,0 +1,54 @@
+﻿PVObject_=pvProject
+  Comment=Project2
+  Version=8.0.21
+  Flags=$00080010
+PrintSettings=TPrintSettings
+  PrintCoverPage=True
+  ClientDesignation=Client
+  UserDesignation=Author
+  PCNDec=1
+EndTags
+MeteoFileName=Jal_b ash Shuy_kh_MN82_SYN.MET
+MeteoFileDate=11/04/26 03:15
+PVObject_SitePrj=pvSite
+  Comment=Jalīb ash Shuyūkh;Kuwait;Asia;
+  Flags=$0006283F
+  NomF=Jalīb ash Shuyūkh_MN82.SIT
+  Site=Jalīb ash Shuyūkh
+  Country=Kuwait
+  Region=Asia
+  Source=Meteonorm 8.2 (1998-2000), Sat=100%
+  SourceType=Meteonorm82DLL
+  Latitude=29.2583
+  Longitude=47.8936
+  Altitude=37
+  TimeZone=3.0
+  HLeg=True
+  UnitsDisp=kWh_m2_d
+  Albedo=0.20
+  DateBeg=01/01/80 00:00
+  DateEnd=31/12/80 23:00
+  GlobalH=110.0,120.8,151.8,181.8,207.2,219.8,222.9,205.8,172.9,140.5,109.1,98.7,1941.4,
+  DiffuseH=43.8,57.7,79.9,92.6,104.5,109.5,101.8,96.3,73.2,68.3,50.3,44.1,922.1,
+  TAmb=12.68,15.35,20.98,26.50,33.68,37.75,39.82,39.20,34.91,29.30,19.92,14.49,27.11,
+  WindVel=3.50,3.89,4.10,4.20,4.30,5.59,5.19,4.40,4.00,3.40,3.29,3.50,4.11,
+  Linke=5.915,7.000,7.000,7.000,7.000,7.000,7.000,7.000,7.000,7.000,6.654,5.895,7.968,
+  RelHum=0.632,0.513,0.362,0.315,0.213,0.151,0.163,0.194,0.206,0.323,0.480,0.612,0.346,
+  Extraterr=187.0,206.6,275.4,308.4,344.0,341.8,348.3,328.4,282.7,245.4,192.6,175.6,3236.2,
+  YrToYrVar=4.614
+End of PVObject pvSite
+Albedo=0.200,0.200,0.200,0.200,0.200,0.200,0.200,0.200,0.200,0.200,0.200,0.200,
+DesignTempMin=-10
+TempOper=50
+TempOperMin=20
+TempOperMax=60
+LimOverloadLoss=4.00
+DiscrOrientDiff=6.00
+SpreadMaxDiff=3.00
+MaxSystem_ShdRatio=1.50
+RegionMeteo=1
+CorrAlttemp=-0.0055
+SiteMeteoMaxDistForList=10
+TranspositionAlgorithm=CircSolSeparate
+ACLossesRef=STC
+End of PVObject pvProject

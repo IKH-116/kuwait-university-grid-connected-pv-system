@@ -1,0 +1,21 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and temporary files
+.vscode/
+.idea/
+*.tmp
+*.bak
+*~
+
+# MATLAB generated files
+*.asv
+*.m~
+slprj/
+codegen/
+
+# PVsyst temporary or generated workspace files
+*.log
+*.temp
